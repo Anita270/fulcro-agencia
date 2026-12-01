@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Fulcro Agência | Sites profissionais em Santa Maria, RS</title>
-<meta name="description" content="Fulcro Agência, Santa Maria, RS. O ponto de apoio para o seu crescimento digital. Estamos selecionando empresas da cidade para receber um site profissional gratuito.">
+<meta name="description" content="Fulcro Agência, Santa Maria, RS. O ponto de apoio para o seu crescimento digital. Sites profissionais para pequenos negócios que já vendem bem e querem parecer do tamanho que são.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -179,6 +179,24 @@ section.sec{padding:130px 0;position:relative}
   .card:hover .shot:not(.inset) img{transform:scale(1.035)}
 }
 .proj-note{margin-top:26px;color:var(--mute);font-size:15px}
+/* sites entregues: computador + celular */
+.stage{position:relative;display:block;padding:26px 26px 0;background:radial-gradient(120% 100% at 20% 0%,var(--navy-3),var(--navy) 60%,#060a17);overflow:hidden}
+.pc{position:relative;border-radius:12px 12px 0 0;overflow:hidden;border:1px solid var(--line-2);border-bottom:0;background:#0b0f1c;box-shadow:0 30px 60px -30px rgba(0,0,0,.9);width:86%;transition:transform 1s var(--ease)}
+.pc-bar{display:flex;align-items:center;gap:6px;height:26px;padding:0 10px;background:#121a33;border-bottom:1px solid var(--line)}
+.pc-bar i{width:8px;height:8px;border-radius:50%;background:rgba(221,226,234,.25)}
+.pc-bar span{margin-left:8px;font-size:10.5px;color:var(--silver-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc img{width:100%;height:auto;aspect-ratio:800/470;object-fit:cover;object-position:top center}
+.phone-mock{position:absolute;right:22px;bottom:-40px;width:27%;max-width:170px;padding:5px;border-radius:26px;background:#05070d;border:1px solid var(--line-2);box-shadow:0 30px 50px -18px rgba(0,0,0,.95);transition:transform 1s var(--ease)}
+.phone-mock img{width:100%;height:auto;aspect-ratio:390/700;object-fit:cover;object-position:top center;border-radius:21px}
+.card.wide .card-in{display:grid;grid-template-columns:1.25fr 1fr}
+.card.wide .stage{padding:34px 34px 0;min-height:100%}
+@media (hover:hover) and (pointer:fine){
+  .card:hover .pc{transform:translateY(-4px)}
+  .card:hover .phone-mock{transform:translateY(-14px) rotate(-2deg)}
+}
+@media (max-width:980px){.card.wide .card-in{display:flex}}
+@media (max-width:560px){.stage{padding:18px 18px 0}.phone-mock{right:14px;width:30%}}
+
 
 /* como funciona */
 .how{background:linear-gradient(180deg,#070c1c,var(--navy) 50%,#070c1c)}
@@ -283,7 +301,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
       </a>
       <ul class="nav-links">
         <li><a href="#oferta">A oferta</a></li>
-        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#projetos">Sites entregues</a></li>
         <li><a href="#como-funciona">Como funciona</a></li>
         <li><a href="#contato">Contato</a></li>
         <li><a href="/briefing/">Briefing</a></li>
@@ -298,11 +316,11 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
     </nav>
     <div class="menu" id="menu">
       <a class="l" href="#oferta">A oferta</a>
-      <a class="l" href="#projetos">Projetos</a>
+      <a class="l" href="#projetos">Sites entregues</a>
       <a class="l" href="#como-funciona">Como funciona</a>
       <a class="l" href="#contato">Contato</a>
       <a class="l" href="/briefing/">Briefing</a>
-      <a class="btn btn-metal" data-wa href="#contato" target="_blank" rel="noopener">Quero meu site gratuito
+      <a class="btn btn-metal" data-wa href="#contato" target="_blank" rel="noopener">Quero meu site
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </a>
     </div>
@@ -315,18 +333,18 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
     <div>
       <span class="eyebrow rv">Fulcro Agência, Santa Maria, RS</span>
       <h1 class="title metal rv" style="--d:80ms">O ponto de apoio para o seu crescimento digital.</h1>
-      <p class="lead rv" style="--d:160ms">Estamos selecionando empresas de Santa Maria para receber um <strong>site profissional gratuito</strong>.</p>
+      <p class="lead rv" style="--d:160ms">Sites profissionais para pequenos negócios que já vendem bem no boca a boca e no Instagram. <strong>Veja abaixo sites que já estão no ar.</strong></p>
       <div class="cta-row rv" style="--d:240ms">
-        <a class="btn btn-metal" data-wa href="#contato" target="_blank" rel="noopener">Quero meu site gratuito
+        <a class="btn btn-metal" data-wa href="#contato" target="_blank" rel="noopener">Quero meu site
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
         </a>
-        <a class="btn btn-ghost" href="#projetos">Ver projetos
+        <a class="btn btn-ghost" href="#projetos">Ver sites entregues
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
         </a>
       </div>
     </div>
     <div class="art rv" style="--d:200ms">
-      <div class="bezel"><div class="bezel-in" id="car" role="region" aria-roledescription="carrossel" aria-label="Prints dos projetos conceito">
+      <div class="bezel"><div class="bezel-in" id="car" role="region" aria-roledescription="carrossel" aria-label="Prints dos sites entregues">
         <div class="car-track" id="car-track" tabindex="0"></div>
         <div class="car-dots" id="car-dots"></div>
       </div></div>
@@ -338,20 +356,20 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow rv">A oferta</span>
-      <h2 class="title h2 rv" style="--d:80ms">Um site profissional, sem custo, para empresas selecionadas de Santa Maria.</h2>
+      <h2 class="title h2 rv" style="--d:80ms">Um site com a cara do seu negócio, pronto para receber clientes.</h2>
     </div>
     <div class="offer-grid">
       <div class="cell rv"><div class="cell-in">
-        <h3>Por que é gratuito</h3>
-        <p>Porque estamos montando o portfólio da agência. Você recebe um site profissional e nós ganhamos um projeto real para mostrar. É uma troca, e dizemos isso desde o começo.</p>
+        <h3>Feito sob medida</h3>
+        <p>Nada de modelo pronto. Cada site é desenhado a partir do seu negócio: suas fotos, suas cores, o jeito que o seu cliente procura e compra.</p>
       </div></div>
       <div class="cell rv" style="--d:90ms"><div class="cell-in">
         <h3>Para quem</h3>
-        <p>Empresas de Santa Maria, escolhidas por nós nesta fase de formação do portfólio.</p>
+        <p>Pequenos negócios que vivem do boca a boca e do Instagram e ainda não têm um site para mostrar.</p>
       </div></div>
       <div class="cell rv" style="--d:180ms"><div class="cell-in">
         <h3>O que você recebe</h3>
-        <p>Um site feito para o seu negócio, que funciona bem no computador e no celular.</p>
+        <p>Um site que funciona bem no computador e no celular, com o botão do WhatsApp sempre à mão.</p>
       </div></div>
     </div>
   </div>
@@ -360,12 +378,12 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <section class="sec" id="projetos">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow rv">Projetos</span>
-      <h2 class="title h2 rv" style="--d:80ms">Projetos conceito da Fulcro.</h2>
-      <p class="lead rv" style="--d:140ms">Sites criados para negócios fictícios, para demonstrar o que entregamos. Não são clientes.</p>
+      <span class="eyebrow rv">Sites entregues</span>
+      <h2 class="title h2 rv" style="--d:80ms">Negócios reais, com site no ar.</h2>
+      <p class="lead rv" style="--d:140ms">Todos estes sites foram feitos pela Fulcro e estão funcionando agora. Clique e veja por conta própria.</p>
     </div>
     <div class="proj-grid" id="proj-grid"></div>
-    <noscript><p class="proj-note">Ative o JavaScript para ver os projetos.</p></noscript>
+    <noscript><p class="proj-note">Ative o JavaScript para ver os sites.</p></noscript>
   </div>
 </section>
 
@@ -387,7 +405,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <section class="sec contact" id="contato">
   <div class="wrap">
     <span class="eyebrow rv">Contato</span>
-    <h2 class="title h2 metal rv" style="--d:80ms">Quer o site gratuito da sua empresa?</h2>
+    <h2 class="title h2 metal rv" style="--d:80ms">Quer um site assim para a sua empresa?</h2>
     <p class="lead rv" style="--d:140ms">Chame no WhatsApp e conte um pouco sobre o seu negócio.</p>
     <a class="btn btn-metal rv" style="--d:200ms" data-wa href="#contato" target="_blank" rel="noopener">Chamar no WhatsApp
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
@@ -410,21 +428,21 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
     <div class="clear rv">
       <div class="clear-in">
         <div>
-          <h3>O que é gratuito e o que não é</h3>
+          <h3>O que você paga</h3>
           <p>Sem letras miúdas: você sabe de tudo antes de começar.</p>
         </div>
         <ul class="clear-list">
           <li>
             <small>Criação do site</small>
-            <p><strong>A criação do site não tem custo.</strong> Estamos montando o portfólio da agência: você recebe o site e nós ganhamos um projeto real para mostrar.</p>
+            <p><strong>Um valor único pela criação</strong>, combinado com você antes de começar.</p>
           </li>
           <li>
             <small>Hospedagem e domínio, pagos por você à Wix</small>
-            <p>Você paga só a hospedagem e o domínio, direto na Wix. Os valores eu te passo na nossa conversa, antes de qualquer assinatura.</p>
+            <p>A hospedagem e o domínio são pagos direto na Wix, no seu nome: o site e o endereço ficam seus. Os valores eu te passo na nossa conversa.</p>
           </li>
           <li>
-            <small>Assinatura</small>
-            <p><strong>Você só assina depois de ver e aprovar o site pronto.</strong></p>
+            <small>Aprovação</small>
+            <p><strong>Você vê o site e pede ajustes antes de ele ir para o ar.</strong></p>
           </li>
         </ul>
       </div>
@@ -449,7 +467,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
     </span>
     <span>Fulcro Agência, Santa Maria, RS</span>
     <a class="ig" href="https://www.instagram.com/fulcroagencia/" target="_blank" rel="noopener" aria-label="Instagram da Fulcro, @fulcroagencia (abre em nova aba)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></a>
-    <span>Os projetos exibidos são conceitos, com dados fictícios.</span>
+    <span>Sites feitos pela Fulcro para clientes reais.</span>
   </div>
 </footer>
 
@@ -465,50 +483,55 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
   /* WhatsApp da agência: só números, com 55 + DDD. */
   var WHATSAPP = '5555984535365';
   var WHATSAPP_EXIBIR = '(55) 98453-5365';
-  var WHATSAPP_MENSAGEM = 'Olá! Vi o portfólio da Fulcro e quero saber mais sobre o site gratuito.';
+  var WHATSAPP_MENSAGEM = 'Olá! Vi o portfólio da Fulcro e quero saber mais sobre um site para a minha empresa.';
 
   /* LOGO: nome do arquivo da logo oficial. Aparece recortada em círculo no topo e no rodapé.
      Vazio ('') ou arquivo ausente mantém o ícone da alavanca. */
   var LOGO = 'logo.png';
 
-  /* PROJETOS: para adicionar um projeto, copie um bloco { ... } e mude os dados.
-     - print:   endereço da imagem do site (no Wix, o link da imagem na mídia).
-     - url:     link do site publicado. Enquanto estiver vazio (''), o botão
-                vira "Ver prévia" e abre o print ampliado.
-     - destaque (opcional): vira um card largo, com um segundo print e uma lista. */
+  /* PROJETOS: sites entregues a clientes reais. Para adicionar, copie um bloco { ... }.
+     - print:   print do site no computador (prints/<cliente>-pc.jpg)
+     - celular: print do site no celular (prints/<cliente>-cel.jpg), aparece num celular por cima
+     - url:     endereço do site no ar. Sem url ('') o card não aparece.
+     Os sites conceito antigos continuam na pasta sites/, só não aparecem mais aqui. */
   var PROJETOS = [
     {
-      nome: 'Patas & Cia',
-      nicho: 'Clínica veterinária',
-      descricao: 'Site com serviços, plantão 24h e agendamento de consulta pelo WhatsApp.',
-      print: 'prints/patas-e-cia.jpg',
-      url: 'sites/patas-e-cia/index.html'
+      nome: 'Guaiúba Paradise',
+      nicho: 'Cabanas pé na lagoa',
+      local: 'Imbituba, SC',
+      descricao: 'Acomodações com valor da diária, experiências, avaliações reais de hóspedes e reserva direto pelo WhatsApp.',
+      print: 'prints/cabanas-pc.jpg',
+      celular: 'prints/cabanas-cel.jpg',
+      url: 'https://www.cabanasguaiubaparadise.com/'
     },
     {
-      nome: 'Navalha de Ouro',
-      nicho: 'Barbearia',
-      descricao: 'Visual escuro e sofisticado, com serviços, Dia do Noivo e agendamento pelo WhatsApp.',
-      print: 'prints/barbearia-navalha-de-ouro.jpg',
-      url: 'sites/barbearia-navalha-de-ouro/index.html'
+      nome: 'Marcos Domingos Advocacia',
+      nicho: 'Escritório de advocacia',
+      local: 'Tubarão, SC',
+      descricao: 'Site sóbrio, dentro das regras da OAB, com as áreas de atuação explicadas e contato direto pelo WhatsApp.',
+      print: 'prints/marcos-pc.jpg',
+      celular: 'prints/marcos-cel.jpg',
+      url: 'https://www.marcosdomingosadvocacia.com.br/'
     },
     {
-      nome: 'Forno da Nonna',
-      nicho: 'Pizzaria',
-      descricao: 'Site de pizzaria com cardápio interativo e pedido direto pelo WhatsApp.',
-      print: 'prints/forno-da-nonna-pizzaria.jpg',
-      url: 'sites/forno-da-nonna-pizzaria/index.html',
-      destaque: {
-        etiqueta: 'Pedido pelo WhatsApp',
-        titulo: 'O cliente monta o pedido no próprio site',
-        itens: [
-          'Escolhe os itens, o tamanho e a quantidade',
-          'Vê o total somado na hora',
-          'Envia o pedido já escrito para o WhatsApp da pizzaria'
-        ],
-        print: 'prints/forno-da-nonna-pedido.jpg'
-      }
+      nome: 'Ateliêda',
+      nicho: 'Curso de modelagem, corte e costura',
+      local: 'Santa Maria, RS',
+      descricao: 'O curso explicado do começo ao fim, com fotos do ateliê, avaliações de alunos e inscrição pelo WhatsApp.',
+      print: 'prints/atelieda-pc.jpg',
+      celular: 'prints/atelieda-cel.jpg',
+      url: 'https://www.atelieda.store/'
+    },
+    {
+      nome: 'Encantos de Ballet',
+      nicho: 'Escola de ballet',
+      local: 'Imbituba, SC',
+      descricao: 'A escola apresentada com galeria de fotos, avaliações reais e agendamento de aula direto pelo WhatsApp.',
+      print: 'prints/ballet-pc.jpg',
+      celular: 'prints/ballet-cel.jpg',
+      url: 'https://www.encantosdeballet.com/'
     }
-  ];
+  ].filter(function(p){return p.url;});
 
   /* ===================== fim da configuração ===================== */
 
@@ -549,48 +572,39 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-si
   }
 
   var grid = document.getElementById('proj-grid');
-  var normais = PROJETOS.filter(function(p){return !p.destaque;}).length;
-  var vistos = 0;
-
   PROJETOS.forEach(function(p, i){
-    var card = el('article', 'card rv' + (p.destaque ? ' wide' : ''));
+    var card = el('article', 'card rv');
     card.style.setProperty('--d', (i % 2) * 90 + 'ms');
+    if(PROJETOS.length % 2 === 1 && i === PROJETOS.length - 1) card.classList.add('wide');
     var inner = el('div', 'card-in');
 
-    if(p.destaque){
-      var shots = el('div', 'shots');
-      shots.appendChild(shot(p.print, 'Tela inicial do site ' + p.nome));
-      if(p.destaque.print) shots.appendChild(shot(p.destaque.print, 'Tela de pedido do site ' + p.nome, 'inset'));
-      inner.appendChild(shots);
-    } else {
-      inner.appendChild(shot(p.print, 'Tela inicial do site ' + p.nome));
-      vistos++;
-      /* um card comum sozinho na última linha ocupa a largura toda */
-      if(normais % 2 === 1 && vistos === normais) card.style.gridColumn = '1 / -1';
+    var stage = el('a', 'stage');
+    stage.href = p.url; stage.target = '_blank'; stage.rel = 'noopener';
+    stage.setAttribute('aria-label', 'Abrir o site ' + p.nome + ' (abre em nova aba)');
+    var pc = el('div', 'pc');
+    var bar = el('div', 'pc-bar'); bar.innerHTML = '<i></i><i></i><i></i>';
+    bar.appendChild(el('span', '', p.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')));
+    var pcImg = el('img'); pcImg.src = p.print; pcImg.alt = 'Site ' + p.nome + ' no computador'; pcImg.loading = 'lazy'; pcImg.width = 800; pcImg.height = 505;
+    pc.appendChild(bar); pc.appendChild(pcImg); stage.appendChild(pc);
+    if(p.celular){
+      var ph = el('div', 'phone-mock');
+      var phImg = el('img'); phImg.src = p.celular; phImg.alt = 'Site ' + p.nome + ' no celular'; phImg.loading = 'lazy'; phImg.width = 390; phImg.height = 844;
+      ph.appendChild(phImg); stage.appendChild(ph);
     }
+    inner.appendChild(stage);
 
     var body = el('div', 'card-body');
     var tags = el('div', 'tags');
-    tags.appendChild(el('span', 'tag', 'Projeto conceito'));
-    if(p.destaque && p.destaque.etiqueta) tags.appendChild(el('span', 'tag hot', p.destaque.etiqueta));
+    tags.appendChild(el('span', 'tag hot', 'No ar'));
+    tags.appendChild(el('span', 'tag', p.local));
     body.appendChild(tags);
     body.appendChild(el('h3', '', p.nome));
     body.appendChild(el('p', 'niche', p.nicho));
     body.appendChild(el('p', 'desc', p.descricao));
-
-    if(p.destaque){
-      var feat = el('div', 'feat');
-      feat.appendChild(el('b', '', p.destaque.titulo));
-      var ul = el('ul');
-      (p.destaque.itens || []).forEach(function(t){ul.appendChild(el('li', '', t));});
-      feat.appendChild(ul);
-      body.appendChild(feat);
-    }
-
     var btn = el('a', 'btn btn-ghost');
-    btn.href = p.url || p.print; btn.target = '_blank'; btn.rel = 'noopener';
-    btn.innerHTML = (p.url ? 'Ver site' : 'Ver prévia') + ARROW;
-    btn.setAttribute('aria-label', (p.url ? 'Ver site ' : 'Ver prévia do site ') + p.nome);
+    btn.href = p.url; btn.target = '_blank'; btn.rel = 'noopener';
+    btn.innerHTML = 'Ver o site no ar' + ARROW;
+    btn.setAttribute('aria-label', 'Ver o site ' + p.nome + ' no ar (abre em nova aba)');
     body.appendChild(btn);
 
     inner.appendChild(body);
